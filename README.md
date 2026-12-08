@@ -231,6 +231,15 @@ reachable throughout.
   keep an always-on machine at home. Also includes a tool to configure the
   module over UDP 48899.
 
+## Acknowledgements
+
+This project was built together with **[Claude](https://www.anthropic.com/claude)**
+(Anthropic's AI model), working in **Claude Code** on the Raspberry Pi itself:
+capturing and decoding the MQTT traffic, reverse-engineering the calibration and
+the `allpollu` index, rebuilding the Wi-Fi provisioning protocol from the official
+APK, and writing and testing every script here. Without it, this Foobot would
+still be a paperweight.
+
 ## Disclaimer
 
 Reverse-engineered from observation of hardware I own, for interoperability and
