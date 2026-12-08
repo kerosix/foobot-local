@@ -221,6 +221,16 @@ reachable throughout.
 - **Do not publish to** `ota`/`mcuota`/`reboot`/`failsafe` topics — see
   `docs/PROTOCOL.md`.
 
+## Related projects
+
+- **[NewFoobot — Foobot cloud restore](https://github.com/bibi-babi/NewFoobot_foobot-cloud-restore)**
+  by [@bibi-babi](https://github.com/bibi-babi) ([guide](http://newfoobot-restart.barbaralerici.net/)) —
+  takes the opposite route: instead of keeping everything on your LAN, it brings
+  the readings back **online**, through a free cloud bridge to a database on your
+  own web server, with a web dashboard and a mobile PWA. A good fit if you don't
+  keep an always-on machine at home. Also includes a tool to configure the
+  module over UDP 48899.
+
 ## Disclaimer
 
 Reverse-engineered from observation of hardware I own, for interoperability and
